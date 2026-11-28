@@ -1,4 +1,3 @@
-
 [
   {
     "id": 1,
@@ -319,5 +318,55 @@
     "hanSuDung": "02/11/2026 23:58",
     "link": "https://shopee.vn/universal-link/search?promotionId=1541170208870400&signature=08cbd8882ec1b05ec203ee0d49c1bc1749e2eceb7c5186cdab4425f4071af08c&voucherCode=MUD1515021120",
     "luuY": "Voucher Shopee Mall, áp dụng ngày 02/11."
+  },
+  {
+    "id": 33,
+    "san": "Lazada",
+    "ma": "THAY_MA_LAZADA_1",
+    "giam": "Giảm X%, tối đa Y.000đ",
+    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
+    "hanSuDung": "12/12/2026 23:59",
+    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
+    "luuY": "Áp dụng cho một số sản phẩm và tài khoản."
+  },
+  {
+    "id": 34,
+    "san": "Lazada",
+    "ma": "THAY_MA_LAZADA_2",
+    "giam": "Giảm X%, tối đa Y.000đ",
+    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
+    "hanSuDung": "12/12/2026 23:59",
+    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
+    "luuY": "Voucher gian hàng, kiểm tra điều kiện trên app."
+  },
+  {
+    "id": 35,
+    "san": "Lazada",
+    "ma": "THAY_MA_LAZADA_3",
+    "giam": "Giảm X.000đ",
+    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
+    "hanSuDung": "12/12/2026 23:59",
+    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
+    "luuY": "Có thể giới hạn số lượng và tài khoản."
+  },
+  {
+    "id": 36,
+    "san": "TikTok Shop",
+    "ma": "THAY_MA_TIKTOK_1",
+    "giam": "Giảm X%, tối đa Y.000đ",
+    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
+    "hanSuDung": "12/12/2026 23:59",
+    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_TIKTOK_SHOP_CỦA_BẠN",
+    "luuY": "Áp dụng trên TikTok Shop cho một số sản phẩm."
+  },
+  {
+    "id": 37,
+    "san": "TikTok Shop",
+    "ma": "THAY_MA_TIKTOK_2",
+    "giam": "Giảm X.000đ",
+    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
+    "hanSuDung": "12/12/2026 23:59",
+    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_TIKTOK_SHOP_CỦA_BẠN",
+    "luuY": "Có thể chỉ áp dụng cho Live hoặc Video."
   }
 ]
