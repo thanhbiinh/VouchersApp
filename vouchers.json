@@ -321,52 +321,62 @@
   },
   {
     "id": 33,
-    "san": "Lazada",
-    "ma": "THAY_MA_LAZADA_1",
-    "giam": "Giảm X%, tối đa Y.000đ",
-    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
-    "hanSuDung": "12/12/2026 23:59",
-    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
-    "luuY": "Áp dụng cho một số sản phẩm và tài khoản."
+    "san": "TikTok Shop",
+    "ma": "00U",
+    "giam": "Giảm 50%",
+    "dieuKien": "Đơn hàng tối thiểu 0đ (theo trang tổng hợp)",
+    "hanSuDung": "Chưa công bố rõ; cần kiểm tra tại bước thanh toán",
+    "link": "https://www.tiktok.com/shop",
+    "luuY": "Mã được một trang tổng hợp voucher đăng ngày 28/11/2026; chưa xác minh trực tiếp trên TikTok. Link mở TikTok Shop chính chủ, không phải link trung gian. Cần thử mã trong giỏ hàng trước khi sử dụng."
   },
   {
     "id": 34,
     "san": "Lazada",
-    "ma": "THAY_MA_LAZADA_2",
-    "giam": "Giảm X%, tối đa Y.000đ",
-    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
-    "hanSuDung": "12/12/2026 23:59",
-    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
-    "luuY": "Voucher gian hàng, kiểm tra điều kiện trên app."
+    "ma": "Voucher Tmall 35% (bấm lưu, không có mã nhập tay công khai)",
+    "giam": "Giảm 35%, tối đa 200.000đ",
+    "dieuKien": "Đơn Tmall từ 199.000đ; không áp dụng ngành điện tử",
+    "hanSuDung": "28/11/2026 (theo nguồn cập nhật)",
+    "link": "https://s.lazada.vn/s.Jy2va?sub_aff_id=vouchersan&t=n",
+    "luuY": "Link rút gọn thuộc lazada.vn, mở trang thu thập voucher trên Lazada. Nên mở bằng ứng dụng và bấm Lưu; voucher có thể hết lượt hoặc phụ thuộc tài khoản."
   },
   {
     "id": 35,
     "san": "Lazada",
-    "ma": "THAY_MA_LAZADA_3",
-    "giam": "Giảm X.000đ",
-    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
-    "hanSuDung": "12/12/2026 23:59",
-    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_LAZADA_CỦA_BẠN",
-    "luuY": "Có thể giới hạn số lượng và tài khoản."
+    "ma": "Voucher Tmall điện tử 30% (bấm lưu, không có mã nhập tay công khai)",
+    "giam": "Giảm 30%, tối đa 180.000đ",
+    "dieuKien": "Đơn Tmall điện tử từ 199.000đ",
+    "hanSuDung": "28/11/2026 (theo nguồn cập nhật)",
+    "link": "https://s.lazada.vn/s.Jy2vh?sub_aff_id=vouchersan&t=n",
+    "luuY": "Link rút gọn thuộc lazada.vn, mở trang thu thập voucher trên Lazada. Chỉ áp dụng hàng điện tử Tmall; voucher có thể hết lượt hoặc phụ thuộc tài khoản."
   },
   {
     "id": 36,
-    "san": "TikTok Shop",
-    "ma": "THAY_MA_TIKTOK_1",
-    "giam": "Giảm X%, tối đa Y.000đ",
-    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
-    "hanSuDung": "12/12/2026 23:59",
-    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_TIKTOK_SHOP_CỦA_BẠN",
-    "luuY": "Áp dụng trên TikTok Shop cho một số sản phẩm."
+    "san": "Lazada",
+    "ma": "Voucher khách mới Tmall 80K (bấm lưu, không có mã nhập tay công khai)",
+    "giam": "Giảm 80.000đ",
+    "dieuKien": "Không yêu cầu đơn tối thiểu; dành cho khách mới Lazada hoặc khách mới Tmall theo điều kiện chương trình",
+    "hanSuDung": "28/11/2026 (theo nguồn cập nhật)",
+    "link": "https://s.lazada.vn/s.JSo5E?sub_aff_id=vouchersan&t=n",
+    "luuY": "Link rút gọn thuộc lazada.vn, mở trang thu thập voucher trên Lazada. Điều kiện khách mới được Lazada xét theo lịch sử tài khoản; cần kiểm tra voucher có hiện nút Lưu."
   },
   {
     "id": 37,
-    "san": "TikTok Shop",
-    "ma": "THAY_MA_TIKTOK_2",
-    "giam": "Giảm X.000đ",
-    "dieuKien": "Đơn hàng tối thiểu Z.000đ",
-    "hanSuDung": "12/12/2026 23:59",
-    "link": "DÁN_LINK_BANNER_MÃ_GIẢM_TIKTOK_SHOP_CỦA_BẠN",
-    "luuY": "Có thể chỉ áp dụng cho Live hoặc Video."
+    "san": "Lazada",
+    "ma": "Voucher khách mới Tmall 60K (bấm lưu, không có mã nhập tay công khai)",
+    "giam": "Giảm 60.000đ",
+    "dieuKien": "Không yêu cầu đơn tối thiểu; dành cho khách mới Lazada hoặc khách mới Tmall theo điều kiện chương trình",
+    "hanSuDung": "28/11/2026 (theo nguồn cập nhật)",
+    "link": "https://s.lazada.vn/s.oLfeA?t=h5-v2_hFa6ZXcrph&sub_aff_id=tlbcjjoow",
+    "luuY": "Link rút gọn thuộc lazada.vn, mở trang thu thập voucher trên Lazada. Điều kiện khách mới được Lazada xét theo lịch sử tài khoản; cần kiểm tra voucher có hiện nút Lưu."
+  },
+  {
+    "id": 38,
+    "san": "Lazada",
+    "ma": "Trang Sale cuối tháng 11/2026 (không phải mã voucher)",
+    "giam": "Tổng hợp chương trình khuyến mãi và voucher trên Lazada",
+    "dieuKien": "Mở trang sự kiện để xem ưu đãi; điều kiện cụ thể tùy từng voucher/sản phẩm",
+    "hanSuDung": "Theo thời gian hiển thị trên trang sự kiện",
+    "link": "https://pages.lazada.vn/wow/gcp/route/lazada/vn/upr_1000345_lazada/channel/vn/upr-router/vn?wx_navbar_transparent=true&hybrid=1&data_prefetch=true&at_iframe=1&disable_bounces=true&lzd_navbar_hidden=true&pha=true&disable_pull_refresh=true&prefetch_replace=1&wh_pid=%2Flazada%2Fmegascenario%2Fvn%2Fsale-cuoi-thang-11-2026%2Ftrang-chinh&spm=a2o4n.homepage.bannerSliderDesktop.d_1",
+    "luuY": "Đường dẫn trang sự kiện Lazada chính chủ do người dùng cung cấp. Đây là trang tổng hợp chương trình, không phải mã giảm giá riêng. Các link nhận voucher Lazada riêng vẫn được giữ ở những mục bên dưới."
   }
 ]
