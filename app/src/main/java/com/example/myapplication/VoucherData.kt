@@ -8,16 +8,6 @@ import kotlinx.serialization.json.Json
 import okhttp3.OkHttpClient
 import okhttp3.Request
 
-@Serializable
-data class Vouchers(
-    val id: Int,
-    val san: String,
-    val ten: String,
-    val ma: String,
-    val giam: String,
-    val dieuKien: String,
-    val hanSuDung: String
-)
 
 suspend fun loadVouchers(): List<Voucher> = withContext(Dispatchers.IO) {
 
